@@ -10,14 +10,22 @@ I’m a Computer Engineering student who likes finding out what software actuall
 
 ```mermaid
 flowchart TB
-  AND("Android<br/><sub>Static & dynamic</sub>")
-  WIN("Windows<br/><sub>PE · ASM · Ghidra</sub>")
-  BEH("Behavior<br/>Structure & runtime")
-  TI("Threat Intel<br/>Reports · IoCs · C2")
-  AUT("Automation<br/>Python tooling")
+  subgraph TARGETS["0x01 // Targets"]
+    AND["Android"]
+    WIN["Windows"]
+  end
 
-  AND --> BEH
-  WIN --> BEH
+  subgraph CORE["0x02 // Analysis"]
+    BEH["Behavior<br/>Structure & runtime"]
+  end
+
+  subgraph OUT["0x03 // Output"]
+    TI["Threat Intel<br/>Reports · IoCs · C2"]
+    AUT["Automation<br/>Python tooling"]
+  end
+
+  AND -->|"Static & dynamic"| BEH
+  WIN -->|"PE · ASM · Ghidra"| BEH
   BEH --> TI
   BEH --> AUT
 
