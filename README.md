@@ -8,14 +8,18 @@ I’m a Computer Engineering student who likes finding out what software actuall
 
 ## `0x01` What I take apart
 
-```text
-sub_dragon_triage()
- ├── android              -> Application analysis, static and dynamic investigation
- ├── windows              -> PE analysis, assembly, Ghidra
- ├── behavior             -> Examining how executables are structured and how programs act
- ├── threat_intelligence  -> Malware reports, IoCs, suspected C2 infrastructure
- └── automation           -> Python tools for analysis and reporting
- ```
+mindmap
+  root((Dragon))
+    Android
+      Static & dynamic analysis
+    Windows
+      PE, assembly, Ghidra
+    Behavior
+      Executable structure & runtime
+    Threat Intel
+      Reports, IoCs, C2 infra
+    Automation
+      Python tooling & reporting
 
 ## `0x02` Toolbox
 
