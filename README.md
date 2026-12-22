@@ -9,32 +9,38 @@ I’m a Computer Engineering student who likes finding out what software actuall
 ## `0x01` What I take apart
 
 ```mermaid
-flowchart TB
-  subgraph TARGETS["0x01 // Targets"]
-    AND["Android"]
-    WIN["Windows"]
-  end
+classDiagram
+  class Dragon {
+    +triage()
+  }
+  class Android {
+    +Static analysis
+    +Dynamic investigation
+  }
+  class Windows {
+    +PE analysis
+    +Assembly & Ghidra
+  }
+  class Behavior {
+    +Executable structure
+    +Runtime actions
+  }
+  class ThreatIntel {
+    +Malware reports
+    +IoCs & suspected C2
+  }
+  class Automation {
+    +Python tools
+    +Reporting
+  }
 
-  subgraph CORE["0x02 // Analysis"]
-    BEH["Behavior<br/>Structure & runtime"]
-  end
-
-  subgraph OUT["0x03 // Output"]
-    TI["Threat Intel<br/>Reports · IoCs · C2"]
-    AUT["Automation<br/>Python tooling"]
-  end
-
-  AND -->|"Static & dynamic"| BEH
-  WIN -->|"PE · ASM · Ghidra"| BEH
-  BEH --> TI
-  BEH --> AUT
-
-  style AND fill:#10221d,stroke:#7ef2a6,stroke-width:2px,color:#e6fff2
-  style WIN fill:#10221d,stroke:#7ef2a6,stroke-width:2px,color:#e6fff2
-  style BEH fill:#241710,stroke:#ff9233,stroke-width:2px,color:#fff1e6
-  style TI fill:#101a29,stroke:#5eead4,stroke-width:2px,color:#e6fffb
-  style AUT fill:#101a29,stroke:#5eead4,stroke-width:2px,color:#e6fffb
+  Dragon --> Android
+  Dragon --> Windows
+  Dragon --> Behavior
+  Behavior --> ThreatIntel
+  Behavior --> Automation
 ```
+
 
 ## `0x02` Toolbox
 
