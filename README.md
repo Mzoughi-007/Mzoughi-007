@@ -22,38 +22,22 @@ I’m a Computer Engineering student who likes finding out what software actuall
   }
 }}%%
 flowchart TB
-  T_LBL["`0x01 // Targets`"]:::lblMint
-  AND("Android"):::mint
-  WIN("Windows"):::mint
-
-  A_LBL["`0x02 // Analysis`"]:::lblOrange
-  BEH("Behavior<br/>Structure & runtime"):::orange
-
-  O_LBL["`0x03 // Output`"]:::lblTeal
-  TI("Threat Intel<br/>Reports · IoCs · C2"):::teal
-  AUT("Automation<br/>Python tooling"):::teal
-
-  T_LBL --- AND
-  T_LBL --- WIN
+  AND("Android")
+  WIN("Windows")
+  BEH("Behavior<br/>Structure & runtime")
+  TI("Threat Intel<br/>Reports · IoCs · C2")
+  AUT("Automation<br/>Python tooling")
 
   AND -->|"Static & dynamic"| BEH
   WIN -->|"PE · ASM · Ghidra"| BEH
+  BEH -->|"Reports & IoCs"| TI
+  BEH -->|"Scripts & tooling"| AUT
 
-  BEH --> A_LBL
-  A_LBL --> O_LBL
-
-  O_LBL --- TI
-  O_LBL --- AUT
-
-  classDef mint fill:#10221d,stroke:#7ef2a6,stroke-width:2px,color:#e6fff2
-  classDef orange fill:#241710,stroke:#ff9233,stroke-width:2px,color:#fff1e6
-  classDef teal fill:#101a29,stroke:#5eead4,stroke-width:2px,color:#e6fffb
-
-  classDef lblMint fill:none,stroke:none,color:#7ef2a6,font-weight:bold
-  classDef lblOrange fill:none,stroke:none,color:#ff9233,font-weight:bold
-  classDef lblTeal fill:none,stroke:none,color:#5eead4,font-weight:bold
-
-  linkStyle 0,1,6,7,8 stroke:#30363d,stroke-width:1px,stroke-dasharray:3 3
+  style AND fill:#10221d,stroke:#7ef2a6,stroke-width:2px,color:#e6fff2
+  style WIN fill:#10221d,stroke:#7ef2a6,stroke-width:2px,color:#e6fff2
+  style BEH fill:#241710,stroke:#ff9233,stroke-width:2px,color:#fff1e6
+  style TI fill:#101a29,stroke:#5eead4,stroke-width:2px,color:#e6fffb
+  style AUT fill:#101a29,stroke:#5eead4,stroke-width:2px,color:#e6fffb
 ```
 
 ## `0x02` Toolbox
