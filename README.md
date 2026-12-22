@@ -30,4 +30,6 @@ I’m a Computer Engineering student who likes finding out what software actuall
 
 ---
 
-<p align="center"><code>strings ./me | grep curious</code></p>
+<p align="center">
+  <img src="./dragon-roar-footer.gif" alt="Two pixel dragon heads open their mouths and breathe fire, revealing: strings ./me | grep curious" width="100%">
+</p>
