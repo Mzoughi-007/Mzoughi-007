@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./binary-story-banner.gif" alt="Every binary tells a story. I just read it backwards." width="100%">
+  <img src="./binary-story-banner.svg" alt="Every binary tells a story. I just read it backwards." width="100%">
 </p>
 
 ## `0x00` whoami
