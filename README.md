@@ -14,7 +14,7 @@ I’m a Computer Engineering student who likes finding out what software actuall
   'themeVariables': {
     'background': '#0f052d',
     'primaryColor': '#0f052d',
-    'primaryTextColor': '#60f973',
+    'primaryTextColor': '#ffffff',
     'primaryBorderColor': '#60f973',
     'lineColor': '#60f973',
     'edgeLabelBackground': '#0f052d',
@@ -33,11 +33,11 @@ flowchart TB
   BEH -->|"Reports<br/>& IoCs"| TI
   BEH -->|"Scripts &<br/>tooling"| AUT
 
-  style AND fill:#0f052d,stroke:#60f973,stroke-width:2px,color:#60f973
-  style WIN fill:#0f052d,stroke:#60f973,stroke-width:2px,color:#60f973
-  style BEH fill:#0f052d,stroke:#60f973,stroke-width:2px,color:#e6fff2
-  style TI fill:#0f052d,stroke:#60f973,stroke-width:2px,color:#60f973
-  style AUT fill:#0f052d,stroke:#60f973,stroke-width:2px,color:#60f973
+  style AND fill:#0f052d,stroke:#60f973,stroke-width:2px,color:#ffffff
+  style WIN fill:#0f052d,stroke:#60f973,stroke-width:2px,color:#ffffff
+  style BEH fill:#0f052d,stroke:#60f973,stroke-width:2px,color:#ffffff
+  style TI fill:#0f052d,stroke:#60f973,stroke-width:2px,color:#ffffff
+  style AUT fill:#0f052d,stroke:#60f973,stroke-width:2px,color:#ffffff
 ```
 
 ## `0x02` Toolbox
