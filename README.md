@@ -21,7 +21,7 @@ I’m a Computer Engineering student who likes finding out what software actuall
     'fontFamily': 'ui-monospace, SFMono-Regular, Menlo, monospace'
   }
 }}%%
-flowchart TB
+flowchart LR
   AND("Android")
   WIN("Windows")
   BEH("Behavior<br/>Structure & runtime")
