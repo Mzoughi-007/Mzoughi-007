@@ -28,10 +28,10 @@ flowchart TB
   TI("Threat Intel<br/>Reports · IoCs · C2")
   AUT("Automation<br/>Python tooling")
 
-  AND -->|"Static & dynamic"| BEH
-  WIN -->|"PE · ASM · Ghidra"| BEH
-  BEH -->|"Reports & IoCs"| TI
-  BEH -->|"Scripts & tooling"| AUT
+  AND -->|"Static &<br/>dynamic"| BEH
+  WIN -->|"PE · ASM<br/>Ghidra"| BEH
+  BEH -->|"Reports<br/>& IoCs"| TI
+  BEH -->|"Scripts &<br/>tooling"| AUT
 
   style AND fill:#10221d,stroke:#7ef2a6,stroke-width:2px,color:#e6fff2
   style WIN fill:#10221d,stroke:#7ef2a6,stroke-width:2px,color:#e6fff2
