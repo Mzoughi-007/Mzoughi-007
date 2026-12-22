@@ -8,18 +8,19 @@ I’m a Computer Engineering student who likes finding out what software actuall
 
 ## `0x01` What I take apart
 
-``` mindmap
-  root((Dragon))
-    Android
-      Static & dynamic analysis
-    Windows
-      PE, assembly, Ghidra
-    Behavior
-      Executable structure & runtime
-    Threat Intel
-      Reports, IoCs, C2 infra
-    Automation
-      Python tooling & reporting
+```mermaid
+flowchart LR
+  CORE((Dragon)) --> AND[Android]
+  CORE --> WIN[Windows]
+  CORE --> BEH[Behavior]
+  CORE --> TI[Threat Intel]
+  CORE --> AUT[Automation]
+
+  AND --> AND_D["Static & dynamic analysis"]
+  WIN --> WIN_D["PE, assembly, Ghidra"]
+  BEH --> BEH_D["Structure & runtime"]
+  TI --> TI_D["Reports, IoCs, C2 infra"]
+  AUT --> AUT_D["Python tooling & reporting"]
 ```
 
 ## `0x02` Toolbox
