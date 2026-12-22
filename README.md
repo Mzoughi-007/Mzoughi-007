@@ -8,13 +8,14 @@ I’m a Computer Engineering student who likes finding out what software actuall
 
 ## `0x01` What I take apart
 
-| Area | What I do |
-|---|---|
-| 📱 **Android** | Application analysis, static and dynamic investigation |
-| 💻 **Windows** | PE analysis, assembly, Ghidra |
-| 🔍 **Behavior** | Examining how executables are structured and how programs act |
-| 🌐 **Threat intelligence** | Malware reports, IoCs, suspected C2 infrastructure |
-| 🐍 **Automation** | Python tools for analysis and reporting |
+```text
+sub_dragon_triage()
+ ├── android              -> Application analysis, static and dynamic investigation
+ ├── windows              -> PE analysis, assembly, Ghidra
+ ├── behavior             -> Examining how executables are structured and how programs act
+ ├── threat_intelligence  -> Malware reports, IoCs, suspected C2 infrastructure
+ └── automation           -> Python tools for analysis and reporting
+ ```
 
 ## `0x02` Toolbox
 
