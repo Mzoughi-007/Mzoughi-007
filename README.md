@@ -9,18 +9,33 @@ I’m a Computer Engineering student who likes finding out what software actuall
 ## `0x01` What I take apart
 
 ```mermaid
-flowchart LR
-  CORE((Dragon)) --> AND[Android]
-  CORE --> WIN[Windows]
-  CORE --> BEH[Behavior]
-  CORE --> TI[Threat Intel]
-  CORE --> AUT[Automation]
+flowchart TB
+  subgraph TARGETS["0x01 // Targets"]
+    AND["Android"]
+    WIN["Windows"]
+  end
 
-  AND --> AND_D["Static & dynamic analysis"]
-  WIN --> WIN_D["PE, assembly, Ghidra"]
-  BEH --> BEH_D["Structure & runtime"]
-  TI --> TI_D["Reports, IoCs, C2 infra"]
-  AUT --> AUT_D["Python tooling & reporting"]
+  subgraph CORE["0x02 // Analysis"]
+    BEH["Behavior<br/>Structure & runtime"]
+  end
+
+  subgraph OUT["0x03 // Output"]
+    TI["Threat Intel<br/>Reports · IoCs · C2"]
+    AUT["Automation<br/>Python tooling"]
+  end
+
+  AND -->|"Static & dynamic"| BEH
+  WIN -->|"PE · ASM · Ghidra"| BEH
+  BEH --> TI
+  BEH --> AUT
+
+  classDef grp fill:#0d1117,stroke:#30363d,color:#9ca3af
+  classDef mint fill:#132a24,stroke:#6ee7b7,stroke-width:1.5px,color:#d1fae5
+  classDef orange fill:#2a1d14,stroke:#fb923c,stroke-width:1.5px,color:#ffedd5
+
+  class AND,WIN mint
+  class BEH orange
+  class TI,AUT mint
 ```
 
 ## `0x02` Toolbox
