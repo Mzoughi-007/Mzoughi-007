@@ -17,45 +17,43 @@ I’m a Computer Engineering student who likes finding out what software actuall
     'primaryTextColor': '#e6edf3',
     'primaryBorderColor': '#58d68d',
     'lineColor': '#58d68d',
-    'secondaryColor': '#0d1117',
-    'tertiaryColor': '#0d1117',
     'edgeLabelBackground': '#0d1117',
-    'clusterBkg': '#0d1117',
-    'clusterBorder': '#243040',
     'fontFamily': 'ui-monospace, SFMono-Regular, Menlo, monospace'
   }
 }}%%
 flowchart TB
-  subgraph TARGETS["0x01 // Targets"]
-    direction LR
-    AND("Android")
-    WIN("Windows")
-  end
+  T_LBL["`0x01 // Targets`"]:::lblMint
+  AND("Android"):::mint
+  WIN("Windows"):::mint
 
-  subgraph CORE["0x02 // Analysis"]
-    BEH("Behavior<br/>Structure & runtime")
-  end
+  A_LBL["`0x02 // Analysis`"]:::lblOrange
+  BEH("Behavior<br/>Structure & runtime"):::orange
 
-  subgraph OUT["0x03 // Output"]
-    direction LR
-    TI("Threat Intel<br/>Reports · IoCs · C2")
-    AUT("Automation<br/>Python tooling")
-  end
+  O_LBL["`0x03 // Output`"]:::lblTeal
+  TI("Threat Intel<br/>Reports · IoCs · C2"):::teal
+  AUT("Automation<br/>Python tooling"):::teal
+
+  T_LBL --- AND
+  T_LBL --- WIN
 
   AND -->|"Static & dynamic"| BEH
   WIN -->|"PE · ASM · Ghidra"| BEH
-  BEH --> TI
-  BEH --> AUT
 
-  style TARGETS fill:#0d1117,stroke:#1f2d3d,stroke-width:1px,stroke-dasharray:4 4,color:#7ef2a6
-  style CORE fill:#0d1117,stroke:#1f2d3d,stroke-width:1px,stroke-dasharray:4 4,color:#ff9233
-  style OUT fill:#0d1117,stroke:#1f2d3d,stroke-width:1px,stroke-dasharray:4 4,color:#7ef2a6
+  BEH --> A_LBL
+  A_LBL --> O_LBL
 
-  style AND fill:#10221d,stroke:#7ef2a6,stroke-width:2px,color:#e6fff2
-  style WIN fill:#10221d,stroke:#7ef2a6,stroke-width:2px,color:#e6fff2
-  style BEH fill:#241710,stroke:#ff9233,stroke-width:2px,color:#fff1e6
-  style TI fill:#101a29,stroke:#5eead4,stroke-width:2px,color:#e6fffb
-  style AUT fill:#101a29,stroke:#5eead4,stroke-width:2px,color:#e6fffb
+  O_LBL --- TI
+  O_LBL --- AUT
+
+  classDef mint fill:#10221d,stroke:#7ef2a6,stroke-width:2px,color:#e6fff2
+  classDef orange fill:#241710,stroke:#ff9233,stroke-width:2px,color:#fff1e6
+  classDef teal fill:#101a29,stroke:#5eead4,stroke-width:2px,color:#e6fffb
+
+  classDef lblMint fill:none,stroke:none,color:#7ef2a6,font-weight:bold
+  classDef lblOrange fill:none,stroke:none,color:#ff9233,font-weight:bold
+  classDef lblTeal fill:none,stroke:none,color:#5eead4,font-weight:bold
+
+  linkStyle 0,1,6,7,8 stroke:#30363d,stroke-width:1px,stroke-dasharray:3 3
 ```
 
 ## `0x02` Toolbox
