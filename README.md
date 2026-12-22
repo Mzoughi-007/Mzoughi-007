@@ -8,7 +8,7 @@ I’m a Computer Engineering student who likes finding out what software actuall
 
 ## `0x01` What I take apart
 
-mindmap
+``` mindmap
   root((Dragon))
     Android
       Static & dynamic analysis
@@ -20,6 +20,7 @@ mindmap
       Reports, IoCs, C2 infra
     Automation
       Python tooling & reporting
+```
 
 ## `0x02` Toolbox
 
