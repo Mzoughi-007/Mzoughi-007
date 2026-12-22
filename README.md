@@ -9,19 +9,37 @@ I’m a Computer Engineering student who likes finding out what software actuall
 ## `0x01` What I take apart
 
 ```mermaid
+%%{init: {
+  'theme': 'base',
+  'themeVariables': {
+    'background': '#0d1117',
+    'primaryColor': '#0f1724',
+    'primaryTextColor': '#e6edf3',
+    'primaryBorderColor': '#58d68d',
+    'lineColor': '#58d68d',
+    'secondaryColor': '#0d1117',
+    'tertiaryColor': '#0d1117',
+    'edgeLabelBackground': '#0d1117',
+    'clusterBkg': '#0d1117',
+    'clusterBorder': '#243040',
+    'fontFamily': 'ui-monospace, SFMono-Regular, Menlo, monospace'
+  }
+}}%%
 flowchart TB
   subgraph TARGETS["0x01 // Targets"]
-    AND["Android"]
-    WIN["Windows"]
+    direction LR
+    AND("Android")
+    WIN("Windows")
   end
 
   subgraph CORE["0x02 // Analysis"]
-    BEH["Behavior<br/>Structure & runtime"]
+    BEH("Behavior<br/>Structure & runtime")
   end
 
   subgraph OUT["0x03 // Output"]
-    TI["Threat Intel<br/>Reports · IoCs · C2"]
-    AUT["Automation<br/>Python tooling"]
+    direction LR
+    TI("Threat Intel<br/>Reports · IoCs · C2")
+    AUT("Automation<br/>Python tooling")
   end
 
   AND -->|"Static & dynamic"| BEH
@@ -29,13 +47,15 @@ flowchart TB
   BEH --> TI
   BEH --> AUT
 
-  classDef grp fill:#0d1117,stroke:#30363d,color:#9ca3af
-  classDef mint fill:#132a24,stroke:#6ee7b7,stroke-width:1.5px,color:#d1fae5
-  classDef orange fill:#2a1d14,stroke:#fb923c,stroke-width:1.5px,color:#ffedd5
+  style TARGETS fill:#0d1117,stroke:#1f2d3d,stroke-width:1px,stroke-dasharray:4 4,color:#7ef2a6
+  style CORE fill:#0d1117,stroke:#1f2d3d,stroke-width:1px,stroke-dasharray:4 4,color:#ff9233
+  style OUT fill:#0d1117,stroke:#1f2d3d,stroke-width:1px,stroke-dasharray:4 4,color:#7ef2a6
 
-  class AND,WIN mint
-  class BEH orange
-  class TI,AUT mint
+  style AND fill:#10221d,stroke:#7ef2a6,stroke-width:2px,color:#e6fff2
+  style WIN fill:#10221d,stroke:#7ef2a6,stroke-width:2px,color:#e6fff2
+  style BEH fill:#241710,stroke:#ff9233,stroke-width:2px,color:#fff1e6
+  style TI fill:#101a29,stroke:#5eead4,stroke-width:2px,color:#e6fffb
+  style AUT fill:#101a29,stroke:#5eead4,stroke-width:2px,color:#e6fffb
 ```
 
 ## `0x02` Toolbox
