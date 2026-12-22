@@ -9,38 +9,36 @@ I’m a Computer Engineering student who likes finding out what software actuall
 ## `0x01` What I take apart
 
 ```mermaid
-classDiagram
-  class Dragon {
-    +triage()
+%%{init: {
+  'theme': 'base',
+  'themeVariables': {
+    'background': '#0f052d',
+    'primaryColor': '#0f052d',
+    'primaryTextColor': '#60f973',
+    'primaryBorderColor': '#60f973',
+    'lineColor': '#60f973',
+    'edgeLabelBackground': '#0f052d',
+    'fontFamily': 'ui-monospace, SFMono-Regular, Menlo, monospace'
   }
-  class Android {
-    +Static analysis
-    +Dynamic investigation
-  }
-  class Windows {
-    +PE analysis
-    +Assembly & Ghidra
-  }
-  class Behavior {
-    +Executable structure
-    +Runtime actions
-  }
-  class ThreatIntel {
-    +Malware reports
-    +IoCs & suspected C2
-  }
-  class Automation {
-    +Python tools
-    +Reporting
-  }
+}}%%
+flowchart TB
+  AND("Android")
+  WIN("Windows")
+  BEH("Behavior<br/>Structure & runtime")
+  TI("Threat Intel<br/>Reports · IoCs · C2")
+  AUT("Automation<br/>Python tooling")
 
-  Dragon --> Android
-  Dragon --> Windows
-  Dragon --> Behavior
-  Behavior --> ThreatIntel
-  Behavior --> Automation
+  AND -->|"Static &<br/>dynamic"| BEH
+  WIN -->|"PE · ASM<br/>Ghidra"| BEH
+  BEH -->|"Reports<br/>& IoCs"| TI
+  BEH -->|"Scripts &<br/>tooling"| AUT
+
+  style AND fill:#0f052d,stroke:#60f973,stroke-width:2px,color:#60f973
+  style WIN fill:#0f052d,stroke:#60f973,stroke-width:2px,color:#60f973
+  style BEH fill:#0f052d,stroke:#60f973,stroke-width:2px,color:#e6fff2
+  style TI fill:#0f052d,stroke:#60f973,stroke-width:2px,color:#60f973
+  style AUT fill:#0f052d,stroke:#60f973,stroke-width:2px,color:#60f973
 ```
-
 
 ## `0x02` Toolbox
 
