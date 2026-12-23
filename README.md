@@ -46,11 +46,11 @@ flowchart LR
 
 ## `0x03` Current focus
 
-```text
-> Open to **PFE internship** opportunities in Malware Analysis, Reverse Engineering & Threat Intelligence.
-> Currently deepening OS internals, memory mappings, and deobfuscation fundamentals alongside threat intelligence investigations.
-> Contact: [LinkedIn](https://www.linkedin.com/in/chiraz-m-b7a921274/)
-```
+
+| `STATUS` | **OPEN TO PFE INTERNSHIP** — Malware Analysis · Reverse Engineering · Threat Intelligence |
+| :--- | :--- |
+| `STACK` | Deepening OS internals, memory mappings & deobfuscation via `pwn.college` + CTI investigations |
+| `PING` | [LinkedIn](https://www.linkedin.com/in/chiraz-m-b7a921274/) |
 
 ---
 
