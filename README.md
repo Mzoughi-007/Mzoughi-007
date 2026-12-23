@@ -39,6 +39,37 @@ flowchart LR
   style TI fill:#0f052d,stroke:#60f973,stroke-width:2px,color:#ffffff
   style AUT fill:#0f052d,stroke:#60f973,stroke-width:2px,color:#ffffff
 ```
+```mermaid
+%%{init: {
+  'theme': 'base',
+  'themeVariables': {
+    'background': '#0f052d',
+    'primaryColor': '#0f052d',
+    'primaryTextColor': '#ffffff',
+    'primaryBorderColor': '#60f973',
+    'lineColor': '#60f973',
+    'fontFamily': 'ui-monospace, SFMono-Regular, Menlo, monospace'
+  }
+}}%%
+flowchart LR
+  AND("Android<br/><sub>Static & dynamic</sub>")
+  WIN("Windows<br/><sub>PE · ASM · Ghidra</sub>")
+  BEH("Behavior<br/><sub>Structure & runtime</sub>")
+  TI("Threat Intel<br/><sub>Reports · IoCs · C2</sub>")
+  AUT("Automation<br/><sub>Python tooling</sub>")
+
+  AND --> BEH
+  WIN --> BEH
+  BEH --> TI
+  BEH --> AUT
+
+  style AND fill:#0f052d,stroke:#60f973,stroke-width:2px,color:#ffffff
+  style WIN fill:#0f052d,stroke:#60f973,stroke-width:2px,color:#ffffff
+  style BEH fill:#0f052d,stroke:#60f973,stroke-width:2px,color:#ffffff
+  style TI fill:#0f052d,stroke:#60f973,stroke-width:2px,color:#ffffff
+  style AUT fill:#0f052d,stroke:#60f973,stroke-width:2px,color:#ffffff
+```
+
 
 ## `0x02` Toolbox
 
