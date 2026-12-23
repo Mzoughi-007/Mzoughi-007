@@ -49,7 +49,7 @@ flowchart LR
 
 | `STATUS` | **OPEN TO PFE INTERNSHIP** — Malware Analysis · Reverse Engineering · Threat Intelligence |
 | :--- | :--- |
-| `STACK` | Deepening OS internals, memory mappings & deobfuscation via `pwn.college` + CTI investigations |
+| `STACK` | Deepening OS internals, memory mappings & deobfuscation via + CTI investigations |
 | `PING` | [LinkedIn](https://www.linkedin.com/in/chiraz-m-b7a921274/) |
 
 ---
