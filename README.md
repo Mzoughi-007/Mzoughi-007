@@ -47,9 +47,9 @@ flowchart LR
 ## `0x03` Current focus
 
 ```text
-[>] Hands-on malware analysis projects
-[>] Android and Windows reverse engineering
-[>] Threat intelligence investigations
+> Open to **PFE internship** opportunities in Malware Analysis, Reverse Engineering & Threat Intelligence.
+> Currently deepening OS internals, memory mappings, and deobfuscation fundamentals alongside threat intelligence investigations.
+> Contact: [LinkedIn](https://www.linkedin.com/in/chiraz-m-b7a921274/)
 ```
 
 ---
