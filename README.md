@@ -30,7 +30,7 @@ flowchart LR
 
   AND -->|"Static &<br/>dynamic&nbsp;"| BEH
   WIN -->|"PE · ASM&nbsp;&nbsp;<br/>Ghidra&nbsp;"| BEH
-  BEH -->|"Reports<br/>&amp; IoCs&nbsp;"| TI
+  BEH -->|"Reports&nbsp;&nbsp;<br/>IoCs&nbsp;"| TI
   BEH -->|"Scripts &amp;<br/>tooling&nbsp;"| AUT
 
   style AND fill:#0f052d,stroke:#60f973,stroke-width:2px,color:#ffffff
